@@ -27,5 +27,6 @@ Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtua
 
 Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset.
 
+![mmc_rkluZ453CF](https://github.com/user-attachments/assets/e889a7cf-8ae5-448e-ae76-7db6d5ed9996)
 
-
+Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite.
