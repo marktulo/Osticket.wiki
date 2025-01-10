@@ -55,6 +55,8 @@ Operating System: Will be installed at a later time
 
 ![image](https://github.com/user-attachments/assets/adbb2a4a-11b9-4b58-91bc-d1bfdfe04ec6)
 
+> :warning: DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti luontivaiheessa.
+
 
 
 
