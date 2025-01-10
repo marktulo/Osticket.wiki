@@ -40,3 +40,12 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin v
 ![image](https://github.com/user-attachments/assets/af80adac-e251-4028-86e1-6ac21165b80f)
 
 Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Assennuksen voi tehdä myös oikealta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4).
+
+```Name: HelpDeskMV
+Generation: Generation 2
+Memory: 4096 MB
+Network: NatSwitch
+Hard Disk: D:\Hyper-v\HelpDeskMV.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed at a later time
+```
+
