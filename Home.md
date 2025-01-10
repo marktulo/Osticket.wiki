@@ -15,19 +15,19 @@ Secure Boot | Microsoft UEFI Certificate Authority
 Kiintolevy | Helpdesk.vhdx
 DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
-![image](https://github.com/user-attachments/assets/c36ce8e8-43c5-40be-8733-ebebdb0a3319)
+![image](https://github.com/user-attachments/assets/45da9b22-d073-4b62-abae-af59df256c1a)
 
 Nimetään virtuaalikone (1) valitaan tallennus hakemisto (2) ja painetaan Next-painiketta (3).
 
-![mmc_ZyKHOKaDYt](https://github.com/user-attachments/assets/a56ab068-20e5-4417-9f07-8f172b6a35f4)
+![image](https://github.com/user-attachments/assets/e74bc4ab-81df-4504-ad9e-4ba7db6122a6)
 
 Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneiksi (Generation 2).
 
-![mmc_pkI5YSxavo](https://github.com/user-attachments/assets/809fd637-987b-42b5-85e0-6e69eb529cb3)
+![image](https://github.com/user-attachments/assets/66678e71-4e72-49e6-9753-e63ad994dd29)
 
 Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset.
 
-![mmc_rkluZ453CF](https://github.com/user-attachments/assets/e889a7cf-8ae5-448e-ae76-7db6d5ed9996)
+![image](https://github.com/user-attachments/assets/53dba420-d2a4-45a9-8549-6dd3868ffb3b)
 
 Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä Internettiin.
 
