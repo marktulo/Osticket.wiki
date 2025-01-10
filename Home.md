@@ -29,4 +29,10 @@ Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dyn
 
 ![mmc_rkluZ453CF](https://github.com/user-attachments/assets/e889a7cf-8ae5-448e-ae76-7db6d5ed9996)
 
-Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite.
+Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä Internettiin.
+
+![image](https://github.com/user-attachments/assets/e3a1c347-8441-4628-9654-0e8bbf4c7b16)
+
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3).
+
+> :warning: Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicketille voi olla esim. 20 GB.
