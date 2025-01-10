@@ -41,7 +41,8 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin v
 
 Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Assennuksen voi tehdä myös oikealta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4).
 
-```Name: HelpDeskMV
+```
+Name: HelpDeskMV
 Generation: Generation 2
 Memory: 4096 MB
 Network: NatSwitch
