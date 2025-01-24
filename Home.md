@@ -59,7 +59,7 @@ Operating System: Will be installed at a later time
 
 ![image](https://github.com/user-attachments/assets/3f20303e-6e15-4328-a576-4f55d36b2368)
 
-Valitse Firmware (1), DVD-asema (2) ja siirrä se verkkokortin yläpuolelle (3).
+Valitse `Firmware` (1), DVD-asema (2) ja siirrä se verkkokortin yläpuolelle (3).
 
 
 
